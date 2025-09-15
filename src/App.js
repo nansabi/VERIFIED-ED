@@ -17,8 +17,8 @@ function App() {
 
   const [demoMode, setDemoMode] = useState(false); // demo mode toggle
 
-  // Replace with your ngrok URL
-  const BACKEND_URL = "https://b37e55da41ae.ngrok-free.app";
+const BACKEND_URL = "https://verifyed-backend.onrender.com";
+
 
   // file upload handler
   const handleFileUpload = (e) => {
